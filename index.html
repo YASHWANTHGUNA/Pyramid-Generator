@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Pyramid Artistry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Pyramid Artistry</h1>
+    <form id="pyramidForm">
+      <label>
+        Height:
+        <input type="number" id="height" min="1" max="20" value="8" required>
+      </label>
+      <label>
+        Character:
+        <input type="text" id="char" maxlength="2" value="#" required>
+      </label>
+      <label>
+        <input type="checkbox" id="inverted" checked>
+        Inverted
+      </label>
+      <label>
+        Color:
+        <input type="color" id="color" value="#23aaff">
+      </label>
+      <button type="submit">Generate</button>
+    </form>
+    <pre id="pyramidDisplay"></pre>
+    <button id="copyBtn">Copy to Clipboard</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
